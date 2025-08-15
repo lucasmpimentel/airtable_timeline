@@ -47,7 +47,7 @@
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/lucasmpimentel/airtable_timeline
 cd timeline
 
 # Install dependencies
